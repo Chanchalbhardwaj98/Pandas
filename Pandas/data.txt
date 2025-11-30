@@ -1,0 +1,42 @@
+1- Understand the data set
+2- Identify the problem
+3 - Plan next steps
+
+
+for rows operation :-
+problem?    1. column , rows?
+            2. what type of?
+            3. Missing data?
+
+
+
+info() method -  used to summarize our dataset
+
+1- no. of rows and column
+2- column name 
+3- datatype
+4- non null counts
+5- memory usage of data frame
+
+
+Problem statement 
+
+1- select specific column  -  by square brackets
+2- filter rows   -  by boolean conditions
+3- combine multiple conditions  -  
+
+selcting columns returns...  1- a series
+                            2- dataframe multiple columns of data
+
+column = df["Column Name"]
+subset = df["Column1", "Column2", "...."]
+
+filtering rows 
+boolean indexing
+
+
+#1. based on a single condition
+filtered_Rows = df[df["salary"]> 50000] 
+
+# combine multiple conditions
+filtered_Rows = df[(df["column"]> value) & (df["column2"]  < 80000)]
